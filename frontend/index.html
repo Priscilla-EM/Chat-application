@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Chat App</title>
+   <style>
+    #chat-box {
+      border: 1px solid #000;
+      height: 300px;           
+      width: 400px;
+      overflow-y: auto;        
+      padding: 10px;
+      margin-bottom: 10px;
+      background-color: #f9f9f9;
+    }
+
+    #chat-box div {
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Chat App</h1>
+
+  <div id="chat-box"></div>
+
+  <form id="chat-form">
+    <input type="text" id="user" placeholder="Your name" required />
+    <input type="text" id="message" placeholder="Type a message" required />
+    <input type="color" id="color" value="#000000" />
+    <button type="submit">Send</button>
+  </form>
+
+
+  <script src="chat.js"></script>
+</body>
+</html>
