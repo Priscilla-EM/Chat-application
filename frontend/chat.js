@@ -1,4 +1,5 @@
-const server = "http://localhost:3000"; // backend address
+const server =
+  "https://priscilla-em-chat-application-backend.hosting.codeyourfuture.io"; // backend address
 const chatBox = document.getElementById("chat-box");
 const chatForm = document.getElementById("chat-form");
 
